@@ -7,7 +7,7 @@ Student Budget Check-In is an AI assistant that helps Canadian college and unive
 - **Published app:** _[link — add after publishing in Build mode]_
 - **Built with:** Google AI Studio (Playground for prompt development, Build mode for the app)
 - **Model:** Gemini 3.5 Flash Lite, temperature 1.0
-- **Group members:** _[names]_
+- **Group members:** Henrique Silverio Sponchiado, Jackson Teshima
 ## Who it is for
  
 Students who manage their own money for the first time, often with irregular income from a part-time job, OSAP or other student aid, scholarships, or family support.
