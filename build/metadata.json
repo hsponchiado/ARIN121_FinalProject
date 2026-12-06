@@ -1,0 +1,6 @@
+{
+  "name": "Student Budget Check-In",
+  "description": "A monthly budget check-in tool for Canadian college and university students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
