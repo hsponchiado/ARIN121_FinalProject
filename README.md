@@ -35,8 +35,10 @@ The app gives general budgeting guidance, not professional financial advice.
 | v0 | [`prompts/v0_initial.md`](prompts/v0_initial.md) | Starting point: Role and Task only |
 | v1 | [`prompts/v1_cycle1_workflow.md`](prompts/v1_cycle1_workflow.md) | Cycle 1: workflow (collect income and expenses first, one question at a time) |
 | v2 | [`prompts/v2_cycle2_calculations.md`](prompts/v2_cycle2_calculations.md) | Cycle 2: calculation rules (convert to monthly, per-term lump sums, show conversions) |
-| v3 | `prompts/v3_cycle3_boundaries.md` | Cycle 3: boundaries for out-of-scope requests _(in progress)_ |
-| v4 | `prompts/v4_cycle4_output_format.md` | Cycle 4: fixed output format and shortfall flag _(in progress)_ |
+| v3 | [`prompts/v3_cycle3_boundaries.md`](prompts/v3_cycle3_boundaries.md)| Cycle 3: boundaries for out-of-scope requests |
+| v4 | [`prompts/v3_cycle3_boundaries.md`](prompts/v3_cycle3_boundaries.md) | Cycle 4: fixed output format and shortfall flag |
  
 The full design, testing cycles and build explanation are in our project workbook.
+
+
  
