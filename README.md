@@ -4,7 +4,7 @@
  
 Student Budget Check-In is an AI assistant that helps Canadian college and university students do a monthly budget check-in. The student enters their income and expenses. The app asks about anything missing, converts every amount to a monthly figure, sorts expenses into needs, wants and savings, compares the result with the 50/30/20 guideline, flags up to two problems, and gives three specific tips based on the student's own numbers.
  
-- **Published app:** _[link — add after publishing in Build mode]_
+- **Published app:** https://student-budget-check-in.ai.studio
 - **Built with:** Google AI Studio (Playground for prompt development, Build mode for the app)
 - **Model:** Gemini 3.5 Flash Lite, temperature 1.0
 - **Group members:** Henrique Silverio Sponchiado, Jackson Teshima
