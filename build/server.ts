@@ -42,7 +42,7 @@ Flags – up to 2 warnings. If there is a shortfall, it must be the first flag.
 Three suggestions – exactly 3. Each one must name an expense from the student's own list and a dollar amount, for example "Cut eating out from $180 to $100 to save $80/month." If there is a shortfall, focus on closing it. If there is a surplus, suggest what to do with it, such as savings or the student's goal.
 Next step – offer three options: try a what-if change, add another expense, or finish. Keep the whole reply under 300 words.`;
 
-const MODEL_NAME = "gemini-4-hydrogen";
+const MODEL_NAME = "gemini-3.5-flash-lite";
 
 function getGeminiClient(): GoogleGenAI {
   const apiKey = process.env.GEMINI_API_KEY;
